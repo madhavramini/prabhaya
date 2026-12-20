@@ -350,6 +350,12 @@ footer{background:var(--deep);color:#9FB6BA;margin-top:clamp(40px,6vh,72px);padd
   .foot-brand{color:#000}
   a{color:#000}
 }
+/* ---------- update notice ---------- */
+.update-box{background:#FDFAF3;color:#17323A;border:2px solid #D9A13B;border-radius:14px;padding:16px 20px;margin:0 0 28px;max-width:720px;font-size:14.5px;line-height:1.7;text-align:left}
+.update-box p{margin:0 0 10px}
+.update-box p:last-child{margin:0}
+.update-box .update-actions a{display:inline-block;background:#3E7B81;color:#fff;font-weight:700;padding:10px 20px;border-radius:99px}
+.update-box .update-help{font-size:13px;color:#4C646C}
 </style>
 </head>
 <body>
@@ -425,6 +431,13 @@ footer{background:var(--deep);color:#9FB6BA;margin-top:clamp(40px,6vh,72px);padd
     <path d="M114 200a86 86 0 0 1 172 0" fill="none" stroke="#F6F1E7" stroke-width="2" opacity=".6"/>
   </svg>
   <div class="hero-inner">
+    <div class="update-box" role="note">
+      <p lang="en"><strong>Already using Prabhaya? Please update.</strong> Download the new app and install it over the old one. <b>Do not uninstall it or clear its data.</b> Then open it once with internet on.</p>
+      <p lang="te"><strong>ఇప్పటికే ప్రభయ వాడుతున్నారా? దయచేసి అప్‌డేట్ చేయండి.</strong> కొత్త యాప్‌ను డౌన్‌లోడ్ చేసి, పాత యాప్ పైనే ఇన్‌స్టాల్ చేయండి. <b>పాత యాప్‌ను తీసేయకండి, దాని డేటాను క్లియర్ చేయకండి.</b> తర్వాత ఇంటర్నెట్ ఆన్ చేసి యాప్‌ను ఒకసారి తెరవండి.</p>
+      <p lang="hi"><strong>क्या आप पहले से Prabhaya इस्तेमाल करती हैं? कृपया अपडेट करें।</strong> नया ऐप डाउनलोड करें और पुराने ऐप के ऊपर ही इंस्टॉल करें। <b>पुराने ऐप को अनइंस्टॉल न करें और उसका डेटा साफ़ न करें।</b> फिर इंटरनेट चालू करके ऐप को एक बार खोलें।</p>
+      <p class="update-actions"><a href="https://github.com/madhavramini/prabhaya/releases/latest/download/prabhaya.apk">Download update · అప్‌డేట్ · अपडेट</a></p>
+      <p class="update-help">“App not installed”? Keep the old app and <a href="#contact">contact us</a>.</p>
+    </div>
     <span class="eyebrow" data-i18n="hero.eyebrow">Effective 16 November 2026 · Version 1.1</span>
     <h1 class="display"><span data-i18n="hero.titleA">Your trust,</span><br><em data-i18n="hero.titleB">in plain language.</em></h1>
     <p class="lede" data-i18n="hero.lede">Prabhaya helps rural families find government schemes, health guidance and nearby services — in Telugu, Hindi and English. This page explains exactly what data the app touches, where it goes, and the control you have over it.</p>
