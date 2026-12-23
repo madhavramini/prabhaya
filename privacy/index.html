@@ -432,11 +432,9 @@ footer{background:var(--deep);color:#9FB6BA;margin-top:clamp(40px,6vh,72px);padd
   </svg>
   <div class="hero-inner">
     <div class="update-box" role="note">
-      <p lang="en"><strong>Already using Prabhaya? Please update.</strong> Download the new app and install it over the old one. <b>Do not uninstall it or clear its data.</b> Then open it once with internet on.</p>
-      <p lang="te"><strong>ఇప్పటికే ప్రభయ వాడుతున్నారా? దయచేసి అప్‌డేట్ చేయండి.</strong> కొత్త యాప్‌ను డౌన్‌లోడ్ చేసి, పాత యాప్ పైనే ఇన్‌స్టాల్ చేయండి. <b>పాత యాప్‌ను తీసేయకండి, దాని డేటాను క్లియర్ చేయకండి.</b> తర్వాత ఇంటర్నెట్ ఆన్ చేసి యాప్‌ను ఒకసారి తెరవండి.</p>
-      <p lang="hi"><strong>क्या आप पहले से Prabhaya इस्तेमाल करती हैं? कृपया अपडेट करें।</strong> नया ऐप डाउनलोड करें और पुराने ऐप के ऊपर ही इंस्टॉल करें। <b>पुराने ऐप को अनइंस्टॉल न करें और उसका डेटा साफ़ न करें।</b> फिर इंटरनेट चालू करके ऐप को एक बार खोलें।</p>
-      <p class="update-actions"><a href="https://github.com/madhavramini/prabhaya/releases/latest/download/prabhaya.apk">Download update · అప్‌డేట్ · अपडेट</a></p>
-      <p class="update-help">“App not installed”? Keep the old app and <a href="#contact">contact us</a>.</p>
+      <p data-i18n="up.a"><strong>Already using Prabhaya? Please update.</strong> Download the new app and install it over the old one. <b>Do not uninstall it or clear its data.</b> Then open it once with internet on.</p>
+      <p class="update-actions"><a href="https://github.com/madhavramini/prabhaya/releases/latest/download/prabhaya.apk" data-i18n="up.b">Download update</a></p>
+      <p class="update-help" data-i18n="up.c">“App not installed”? Keep the old app and <a href="#contact">contact us</a>.</p>
     </div>
     <span class="eyebrow" data-i18n="hero.eyebrow">Effective 16 November 2026 · Version 1.1</span>
     <h1 class="display"><span data-i18n="hero.titleA">Your trust,</span><br><em data-i18n="hero.titleB">in plain language.</em></h1>
@@ -734,6 +732,7 @@ const CONTACT_URL = "https://github.com/madhavramini/prabhaya/issues";
 
 /* ---------- translations (English is captured from the markup) ---------- */
 const TE = {
+"up.a":"<strong>ఇప్పటికే ప్రభయ వాడుతున్నారా? దయచేసి అప్‌డేట్ చేయండి.</strong> కొత్త యాప్‌ను డౌన్‌లోడ్ చేసి, పాత యాప్ పైనే ఇన్‌స్టాల్ చేయండి. <b>పాత యాప్‌ను తీసేయకండి, దాని డేటాను క్లియర్ చేయకండి.</b> తర్వాత ఇంటర్నెట్ ఆన్ చేసి యాప్‌ను ఒకసారి తెరవండి.","up.b":"అప్‌డేట్ డౌన్‌లోడ్ చేయండి","up.c":"“App not installed” అని వస్తే పాత యాప్‌ను తీసేయకండి, <a href=\"#contact\">మమ్మల్ని సంప్రదించండి</a>.",
 "s5.t1t":"ఓపెన్‌ఏఐ","s5.t2t":"గూగుల్ ఎంఎల్ కిట్","s5.t3t":"ఆండ్రాయిడ్ స్పీచ్ మరియు టీటీఎస్","s5.t4t":"గూగుల్ ప్లే సేవలు","s5.t5t":"గూగుల్ మ్యాప్స్",
 "brand.name":"ప్రభయ","nav.github":"గిట్‌హబ్",
 "misc.skip":"ముఖ్య కంటెంట్‌కు వెళ్లండి",
@@ -814,6 +813,7 @@ const TE = {
 };
 
 const HI = {
+"up.a":"<strong>क्या आप पहले से Prabhaya इस्तेमाल करती हैं? कृपया अपडेट करें।</strong> नया ऐप डाउनलोड करें और पुराने ऐप के ऊपर ही इंस्टॉल करें। <b>पुराने ऐप को अनइंस्टॉल न करें और उसका डेटा साफ़ न करें।</b> फिर इंटरनेट चालू करके ऐप को एक बार खोलें।","up.b":"अपडेट डाउनलोड करें","up.c":"“App not installed” दिखे तो पुराना ऐप न हटाएँ, <a href=\"#contact\">हमसे संपर्क करें</a>.",
 "s5.t1t":"ओपनएआई","s5.t2t":"गूगल एमएल किट","s5.t3t":"एंड्रॉइड स्पीच और टीटीएस","s5.t4t":"गूगल प्ले सेवाएँ","s5.t5t":"गूगल मैप्स",
 "brand.name":"प्रभया","nav.github":"गिटहब",
 "misc.skip":"मुख्य सामग्री पर जाएँ",
